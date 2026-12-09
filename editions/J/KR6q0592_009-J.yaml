@@ -8,75 +8,75 @@ body:
   hash: sha256:0183a4cfb81a269f02eed17e6633365e744e87428567a38817832feb73ed0134
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 竺峰敏禪師後錄卷下, id: KR6q0592_J_6c-juan-start, juan_n: 6c, jhead: 竺峰敏禪師後錄卷下}
-  - {type: 附文, offset: 7, content: 示眾, id: KR6q0592_J_6c-mulu-1, level: '2'}
-  - {type: 附文, offset: 544, content: 茶話, id: KR6q0592_J_6c-mulu-2, level: '2'}
-  - {type: 附文, offset: 1279, content: 佛事, id: KR6q0592_J_6c-mulu-3, level: '2'}
-  - {type: 附文, offset: 1281, content: 挂鐘板, id: KR6q0592_J_6c-mulu-4, level: '3'}
-  - {type: 附文, offset: 1335, content: 禮酆鄰聚雲師太舍利塔拈香, id: KR6q0592_J_6c-mulu-5, level: '3'}
-  - {type: 附文, offset: 1465, content: 禮灼然和尚並外祖祇園主塔拈香, id: KR6q0592_J_6c-mulu-6, level: '3'}
-  - {type: 附文, offset: 1574, content: 禮聚雲祖塔拈香, id: KR6q0592_J_6c-mulu-7, level: '3'}
-  - {type: 附文, offset: 1662, content: 禮九峰汾陽般若四維懋谷眾法兄和尚塔拈香, id: KR6q0592_J_6c-mulu-8, level: '3'}
-  - {type: 附文, offset: 1808, content: 鑑堂上座封龕, id: KR6q0592_J_6c-mulu-9, level: '3'}
-  - {type: 附文, offset: 1872, content: 起龕, id: KR6q0592_J_6c-mulu-10, level: '3'}
-  - {type: 附文, offset: 1914, content: 舉火, id: KR6q0592_J_6c-mulu-11, level: '3'}
-  - {type: 附文, offset: 1969, content: 挂真, id: KR6q0592_J_6c-mulu-12, level: '3'}
-  - {type: 附文, offset: 2005, content: 起骨, id: KR6q0592_J_6c-mulu-13, level: '3'}
-  - {type: 附文, offset: 2066, content: 常樂院入塔, id: KR6q0592_J_6c-mulu-14, level: '3'}
-  - {type: 附文, offset: 2127, content: 優曇院入塔, id: KR6q0592_J_6c-mulu-15, level: '3'}
-  - {type: 附文, offset: 2177, content: 安位, id: KR6q0592_J_6c-mulu-16, level: '3'}
-  - {type: 附文, offset: 2227, content: 正知大德起龕, id: KR6q0592_J_6c-mulu-17, level: '3'}
-  - {type: 附文, offset: 2284, content: 舉火, id: KR6q0592_J_6c-mulu-18, level: '3'}
-  - {type: 附文, offset: 2371, content: 安位, id: KR6q0592_J_6c-mulu-19, level: '3'}
-  - {type: 附文, offset: 2428, content: 起骨, id: KR6q0592_J_6c-mulu-20, level: '3'}
-  - {type: 附文, offset: 2476, content: 入塔, id: KR6q0592_J_6c-mulu-21, level: '3'}
-  - {type: 附文, offset: 2540, content: 覷井耆德入塔, id: KR6q0592_J_6c-mulu-22, level: '3'}
-  - {type: 附文, offset: 2611, content: 安位, id: KR6q0592_J_6c-mulu-23, level: '3'}
-  - {type: 附文, offset: 2657, content: 睿珍上座舉火, id: KR6q0592_J_6c-mulu-24, level: '3'}
-  - {type: 附文, offset: 2744, content: 起骨, id: KR6q0592_J_6c-mulu-25, level: '3'}
-  - {type: 附文, offset: 2812, content: 讚偈, id: KR6q0592_J_6c-mulu-26, level: '2'}
-  - {type: 附文, offset: 2814, content: 高峰三老和尚讚, id: KR6q0592_J_6c-mulu-27, level: '3'}
-  - {type: 附文, offset: 2924, content: 金山圖讚, id: KR6q0592_J_6c-mulu-28, level: '3'}
-  - {type: 附文, offset: 3079, content: 鑑堂上座讚, id: KR6q0592_J_6c-mulu-29, level: '3'}
-  - {type: 附文, offset: 3160, content: 又讚, id: KR6q0592_J_6c-mulu-30, level: '3'}
-  - {type: 附文, offset: 3236, content: 祝郡侯金公大護法, id: KR6q0592_J_6c-mulu-31, level: '3'}
-  - {type: 附文, offset: 3284, content: 寄郡侯朱公大護法, id: KR6q0592_J_6c-mulu-32, level: '3'}
-  - {type: 附文, offset: 3332, content: 祝馬司君, id: KR6q0592_J_6c-mulu-33, level: '3'}
-  - {type: 附文, offset: 3376, content: 示紫溪法姪孫, id: KR6q0592_J_6c-mulu-34, level: '3'}
-  - {type: 附文, offset: 3410, content: 示胡先貴寰名璡號祥蔭, id: KR6q0592_J_6c-mulu-35, level: '3'}
-  - {type: 附文, offset: 3448, content: 示劉朝佐漢卿名璥號碩蔭, id: KR6q0592_J_6c-mulu-36, level: '3'}
-  - {type: 附文, offset: 3487, content: 示蔡永貴九鼎名玘號普蔭, id: KR6q0592_J_6c-mulu-37, level: '3'}
-  - {type: 附文, offset: 3526, content: 示劉顯雲榮衢名瓅號崇蔭, id: KR6q0592_J_6c-mulu-38, level: '3'}
-  - {type: 附文, offset: 3565, content: 示黃起鳳騰霄名𤩒號繩蔭, id: KR6q0592_J_6c-mulu-39, level: '3'}
-  - {type: 附文, offset: 3604, content: 弔悟徹耆德, id: KR6q0592_J_6c-mulu-40, level: '3'}
-  - {type: 附文, offset: 3637, content: 弔冰壺上座, id: KR6q0592_J_6c-mulu-41, level: '3'}
-  - {type: 附文, offset: 3698, content: 弔淨修大德, id: KR6q0592_J_6c-mulu-42, level: '3'}
-  - {type: 附文, offset: 3731, content: 弔樂居士, id: KR6q0592_J_6c-mulu-43, level: '3'}
-  - {type: 附文, offset: 3763, content: 聯芳, id: KR6q0592_J_6c-mulu-44, level: '2'}
-  - {type: 附文, offset: 3765, content: 囑祖堂監院, id: KR6q0592_J_6c-mulu-45, level: '3'}
-  - {type: 附文, offset: 3826, content: 囑兆堂藏主, id: KR6q0592_J_6c-mulu-46, level: '3'}
-  - {type: 附文, offset: 3887, content: 囑德堂上座, id: KR6q0592_J_6c-mulu-47, level: '3'}
-  - {type: 附文, offset: 3948, content: 囑憲堂知眾, id: KR6q0592_J_6c-mulu-48, level: '3'}
-  - {type: 附文, offset: 4009, content: 囑覿堂知客, id: KR6q0592_J_6c-mulu-49, level: '3'}
-  - {type: 附文, offset: 4070, content: 囑曉堂書記, id: KR6q0592_J_6c-mulu-50, level: '3'}
-  - {type: 附文, offset: 4131, content: 囑杲堂掌教, id: KR6q0592_J_6c-mulu-51, level: '3'}
-  - {type: 附文, offset: 4192, content: 囑几堂知藏, id: KR6q0592_J_6c-mulu-52, level: '3'}
-  - {type: 附文, offset: 4253, content: 囑燦堂上座住峨眉山, id: KR6q0592_J_6c-mulu-53, level: '3'}
-  - {type: 附文, offset: 4318, content: 囑耀堂上座, id: KR6q0592_J_6c-mulu-54, level: '3'}
-  - {type: 附文, offset: 4379, content: 代囑立堂法姪, id: KR6q0592_J_6c-mulu-55, level: '3'}
-  - {type: 附文, offset: 4441, content: 代囑茂堂法姪, id: KR6q0592_J_6c-mulu-56, level: '3'}
-  - {type: 附文, offset: 4503, content: 代囑容也法孫, id: KR6q0592_J_6c-mulu-57, level: '3'}
-  - {type: 附文, offset: 4537, content: 代囑玉堂法姪, id: KR6q0592_J_6c-mulu-58, level: '3'}
-  - {type: 附文, offset: 4599, content: 代囑果堂法姪, id: KR6q0592_J_6c-mulu-59, level: '3'}
-  - {type: 附文, offset: 4661, content: 代囑體宗法孫, id: KR6q0592_J_6c-mulu-60, level: '3'}
-  - {type: 附文, offset: 4695, content: 代囑覺宗法孫, id: KR6q0592_J_6c-mulu-61, level: '3'}
-  - {type: 附文, offset: 4729, content: 囑朱曇馥居士, id: KR6q0592_J_6c-mulu-62, level: '3'}
-  - {type: 附文, offset: 4763, content: 囑況柄衡廣化居士, id: KR6q0592_J_6c-mulu-63, level: '3'}
-  - {type: 附文, offset: 4799, content: 辭世, id: KR6q0592_J_6c-mulu-64, level: '2'}
-  - {type: 附文, offset: 4799, content: 辭世別郡侯施公, id: KR6q0592_J_6c-mulu-65, level: '3'}
-  - {type: 附文, offset: 4846, content: 辭世遺偈, id: KR6q0592_J_6c-mulu-66, level: '3'}
+  - {type: 'cbeta:mulu', offset: 7, content: 示眾, id: KR6q0592_J_6c-mulu-1, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 544, content: 茶話, id: KR6q0592_J_6c-mulu-2, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1279, content: 佛事, id: KR6q0592_J_6c-mulu-3, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1281, content: 挂鐘板, id: KR6q0592_J_6c-mulu-4, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1335, content: 禮酆鄰聚雲師太舍利塔拈香, id: KR6q0592_J_6c-mulu-5, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1465, content: 禮灼然和尚並外祖祇園主塔拈香, id: KR6q0592_J_6c-mulu-6, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1574, content: 禮聚雲祖塔拈香, id: KR6q0592_J_6c-mulu-7, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1662, content: 禮九峰汾陽般若四維懋谷眾法兄和尚塔拈香, id: KR6q0592_J_6c-mulu-8, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1808, content: 鑑堂上座封龕, id: KR6q0592_J_6c-mulu-9, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1872, content: 起龕, id: KR6q0592_J_6c-mulu-10, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1914, content: 舉火, id: KR6q0592_J_6c-mulu-11, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 1969, content: 挂真, id: KR6q0592_J_6c-mulu-12, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2005, content: 起骨, id: KR6q0592_J_6c-mulu-13, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2066, content: 常樂院入塔, id: KR6q0592_J_6c-mulu-14, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2127, content: 優曇院入塔, id: KR6q0592_J_6c-mulu-15, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2177, content: 安位, id: KR6q0592_J_6c-mulu-16, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2227, content: 正知大德起龕, id: KR6q0592_J_6c-mulu-17, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2284, content: 舉火, id: KR6q0592_J_6c-mulu-18, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2371, content: 安位, id: KR6q0592_J_6c-mulu-19, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2428, content: 起骨, id: KR6q0592_J_6c-mulu-20, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2476, content: 入塔, id: KR6q0592_J_6c-mulu-21, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2540, content: 覷井耆德入塔, id: KR6q0592_J_6c-mulu-22, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2611, content: 安位, id: KR6q0592_J_6c-mulu-23, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2657, content: 睿珍上座舉火, id: KR6q0592_J_6c-mulu-24, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2744, content: 起骨, id: KR6q0592_J_6c-mulu-25, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2812, content: 讚偈, id: KR6q0592_J_6c-mulu-26, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2814, content: 高峰三老和尚讚, id: KR6q0592_J_6c-mulu-27, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 2924, content: 金山圖讚, id: KR6q0592_J_6c-mulu-28, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3079, content: 鑑堂上座讚, id: KR6q0592_J_6c-mulu-29, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3160, content: 又讚, id: KR6q0592_J_6c-mulu-30, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3236, content: 祝郡侯金公大護法, id: KR6q0592_J_6c-mulu-31, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3284, content: 寄郡侯朱公大護法, id: KR6q0592_J_6c-mulu-32, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3332, content: 祝馬司君, id: KR6q0592_J_6c-mulu-33, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3376, content: 示紫溪法姪孫, id: KR6q0592_J_6c-mulu-34, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3410, content: 示胡先貴寰名璡號祥蔭, id: KR6q0592_J_6c-mulu-35, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3448, content: 示劉朝佐漢卿名璥號碩蔭, id: KR6q0592_J_6c-mulu-36, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3487, content: 示蔡永貴九鼎名玘號普蔭, id: KR6q0592_J_6c-mulu-37, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3526, content: 示劉顯雲榮衢名瓅號崇蔭, id: KR6q0592_J_6c-mulu-38, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3565, content: 示黃起鳳騰霄名𤩒號繩蔭, id: KR6q0592_J_6c-mulu-39, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3604, content: 弔悟徹耆德, id: KR6q0592_J_6c-mulu-40, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3637, content: 弔冰壺上座, id: KR6q0592_J_6c-mulu-41, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3698, content: 弔淨修大德, id: KR6q0592_J_6c-mulu-42, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3731, content: 弔樂居士, id: KR6q0592_J_6c-mulu-43, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3763, content: 聯芳, id: KR6q0592_J_6c-mulu-44, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3765, content: 囑祖堂監院, id: KR6q0592_J_6c-mulu-45, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3826, content: 囑兆堂藏主, id: KR6q0592_J_6c-mulu-46, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3887, content: 囑德堂上座, id: KR6q0592_J_6c-mulu-47, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 3948, content: 囑憲堂知眾, id: KR6q0592_J_6c-mulu-48, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4009, content: 囑覿堂知客, id: KR6q0592_J_6c-mulu-49, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4070, content: 囑曉堂書記, id: KR6q0592_J_6c-mulu-50, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4131, content: 囑杲堂掌教, id: KR6q0592_J_6c-mulu-51, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4192, content: 囑几堂知藏, id: KR6q0592_J_6c-mulu-52, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4253, content: 囑燦堂上座住峨眉山, id: KR6q0592_J_6c-mulu-53, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4318, content: 囑耀堂上座, id: KR6q0592_J_6c-mulu-54, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4379, content: 代囑立堂法姪, id: KR6q0592_J_6c-mulu-55, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4441, content: 代囑茂堂法姪, id: KR6q0592_J_6c-mulu-56, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4503, content: 代囑容也法孫, id: KR6q0592_J_6c-mulu-57, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4537, content: 代囑玉堂法姪, id: KR6q0592_J_6c-mulu-58, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4599, content: 代囑果堂法姪, id: KR6q0592_J_6c-mulu-59, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4661, content: 代囑體宗法孫, id: KR6q0592_J_6c-mulu-60, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4695, content: 代囑覺宗法孫, id: KR6q0592_J_6c-mulu-61, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4729, content: 囑朱曇馥居士, id: KR6q0592_J_6c-mulu-62, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4763, content: 囑況柄衡廣化居士, id: KR6q0592_J_6c-mulu-63, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4799, content: 辭世, id: KR6q0592_J_6c-mulu-64, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4799, content: 辭世別郡侯施公, id: KR6q0592_J_6c-mulu-65, level: '3', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 4846, content: 辭世遺偈, id: KR6q0592_J_6c-mulu-66, level: '3', mulu_type: 附文}
   - {type: 'cbeta:juan-end', offset: 4928, content: 竺峰敏禪師後錄卷下終後附塔銘行狀, id: KR6q0592_J_6c-juan-end, juan_n: 6c, jhead: 竺峰敏禪師後錄卷下終後附塔銘行狀}
-  - {type: 附文, offset: 4928, content: 塔銘, id: KR6q0592_J_6c-mulu-67, level: '2'}
-  - {type: 附文, offset: 5839, content: 行狀, id: KR6q0592_J_6c-mulu-68, level: '2'}
+  - {type: 'cbeta:mulu', offset: 4928, content: 塔銘, id: KR6q0592_J_6c-mulu-67, level: '2', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 5839, content: 行狀, id: KR6q0592_J_6c-mulu-68, level: '2', mulu_type: 附文}
 metadata:
   title: 竺峰敏禪師語錄
   edition:
@@ -85,4 +85,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB483.xml
     old_id: J40nB483
-hash: sha256:fa54ce884c57c1e23015b802cca13dcef313cd608571aa08d3aedaedadb8c96b
+hash: sha256:b46e068d660783c333f75dc1fe90657ac210bff42a09580744e1bf8cc60d2bbc

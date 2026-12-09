@@ -8,86 +8,86 @@ body:
   hash: sha256:9ccd8710ec062de0a2fc8ba050fe12c17757b84ce17f374d5e80d206b29d04c2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 竺峰敏禪師語錄卷之三, id: KR6q0592_J_003-juan-start, juan_n: '003', jhead: 竺峰敏禪師語錄卷之三}
-  - {type: 其他, offset: 9, content: 機緣, id: KR6q0592_J_003-mulu-1, level: '1'}
-  - {type: 其他, offset: 514, content: 佛事, id: KR6q0592_J_003-mulu-2, level: '1'}
-  - {type: 其他, offset: 516, content: 挂鐘, id: KR6q0592_J_003-mulu-3, level: '2'}
-  - {type: 其他, offset: 643, content: 入關, id: KR6q0592_J_003-mulu-4, level: '2'}
-  - {type: 其他, offset: 809, content: 慶忠老人起龕, id: KR6q0592_J_003-mulu-5, level: '2'}
-  - {type: 其他, offset: 863, content: 入塔, id: KR6q0592_J_003-mulu-6, level: '2'}
-  - {type: 其他, offset: 977, content: 首九設供, id: KR6q0592_J_003-mulu-7, level: '2'}
-  - {type: 其他, offset: 1036, content: 聚雲師翁設忌, id: KR6q0592_J_003-mulu-8, level: '2'}
-  - {type: 其他, offset: 1132, content: 塑慶忠老人真成安座, id: KR6q0592_J_003-mulu-9, level: '2'}
-  - {type: 其他, offset: 1204, content: 老人周年設供, id: KR6q0592_J_003-mulu-10, level: '2'}
-  - {type: 其他, offset: 1265, content: 慶忠老人圓塔, id: KR6q0592_J_003-mulu-11, level: '2'}
-  - {type: 其他, offset: 1339, content: 禮聚雲祖塔, id: KR6q0592_J_003-mulu-12, level: '2'}
-  - {type: 其他, offset: 1493, content: 慶忠老人設忌, id: KR6q0592_J_003-mulu-13, level: '2'}
-  - {type: 其他, offset: 1570, content: 禮佛日東明和尚塔, id: KR6q0592_J_003-mulu-14, level: '2'}
-  - {type: 其他, offset: 1639, content: 體如和尚起龕, id: KR6q0592_J_003-mulu-15, level: '2'}
-  - {type: 其他, offset: 1727, content: 下火, id: KR6q0592_J_003-mulu-16, level: '2'}
-  - {type: 其他, offset: 1824, content: 起骨, id: KR6q0592_J_003-mulu-17, level: '2'}
-  - {type: 其他, offset: 1899, content: 安座, id: KR6q0592_J_003-mulu-18, level: '2'}
-  - {type: 其他, offset: 1941, content: 繩若禪人下火, id: KR6q0592_J_003-mulu-19, level: '2'}
-  - {type: 其他, offset: 1987, content: 天峰和尚下火, id: KR6q0592_J_003-mulu-20, level: '2'}
-  - {type: 其他, offset: 2064, content: 石琦上座起龕, id: KR6q0592_J_003-mulu-21, level: '2'}
-  - {type: 其他, offset: 2124, content: 下火, id: KR6q0592_J_003-mulu-22, level: '2'}
-  - {type: 其他, offset: 2206, content: 起骨, id: KR6q0592_J_003-mulu-23, level: '2'}
-  - {type: 其他, offset: 2255, content: 入塔, id: KR6q0592_J_003-mulu-24, level: '2'}
-  - {type: 其他, offset: 2324, content: 笑傳禪人下火, id: KR6q0592_J_003-mulu-25, level: '2'}
-  - {type: 其他, offset: 2376, content: 明心禪人起龕, id: KR6q0592_J_003-mulu-26, level: '2'}
-  - {type: 其他, offset: 2428, content: 下火, id: KR6q0592_J_003-mulu-27, level: '2'}
-  - {type: 其他, offset: 2490, content: 起骨, id: KR6q0592_J_003-mulu-28, level: '2'}
-  - {type: 其他, offset: 2548, content: 入塔, id: KR6q0592_J_003-mulu-29, level: '2'}
-  - {type: 其他, offset: 2597, content: 慎初禪人下火, id: KR6q0592_J_003-mulu-30, level: '2'}
-  - {type: 其他, offset: 2658, content: 密行大德起龕, id: KR6q0592_J_003-mulu-31, level: '2'}
-  - {type: 其他, offset: 2708, content: 下火, id: KR6q0592_J_003-mulu-32, level: '2'}
-  - {type: 其他, offset: 2782, content: 起骨, id: KR6q0592_J_003-mulu-33, level: '2'}
-  - {type: 其他, offset: 2836, content: 入塔, id: KR6q0592_J_003-mulu-34, level: '2'}
-  - {type: 其他, offset: 2910, content: 常明大德起龕, id: KR6q0592_J_003-mulu-35, level: '2'}
-  - {type: 其他, offset: 2954, content: 下火, id: KR6q0592_J_003-mulu-36, level: '2'}
-  - {type: 其他, offset: 3001, content: 汾陽和尚應九, id: KR6q0592_J_003-mulu-37, level: '2'}
-  - {type: 其他, offset: 3108, content: 喬松和尚設供, id: KR6q0592_J_003-mulu-38, level: '2'}
-  - {type: 其他, offset: 3170, content: 眉山和尚設供, id: KR6q0592_J_003-mulu-39, level: '2'}
-  - {type: 其他, offset: 3221, content: 紫垣上座起龕, id: KR6q0592_J_003-mulu-40, level: '2'}
-  - {type: 其他, offset: 3300, content: 下火, id: KR6q0592_J_003-mulu-41, level: '2'}
-  - {type: 其他, offset: 3367, content: 俱非上座起龕, id: KR6q0592_J_003-mulu-42, level: '2'}
-  - {type: 其他, offset: 3439, content: 下火, id: KR6q0592_J_003-mulu-43, level: '2'}
-  - {type: 其他, offset: 3516, content: 起骨, id: KR6q0592_J_003-mulu-44, level: '2'}
-  - {type: 其他, offset: 3559, content: 安位, id: KR6q0592_J_003-mulu-45, level: '2'}
-  - {type: 其他, offset: 3601, content: 起瓶, id: KR6q0592_J_003-mulu-46, level: '2'}
-  - {type: 其他, offset: 3632, content: 入塔, id: KR6q0592_J_003-mulu-47, level: '2'}
-  - {type: 其他, offset: 3710, content: 恒心禪德起龕, id: KR6q0592_J_003-mulu-48, level: '2'}
-  - {type: 其他, offset: 3774, content: 入塔, id: KR6q0592_J_003-mulu-49, level: '2'}
-  - {type: 其他, offset: 3823, content: 安位, id: KR6q0592_J_003-mulu-50, level: '2'}
-  - {type: 其他, offset: 3857, content: 慈運和尚應九, id: KR6q0592_J_003-mulu-51, level: '2'}
-  - {type: 其他, offset: 4014, content: 埜雲老和尚封龕, id: KR6q0592_J_003-mulu-52, level: '2'}
-  - {type: 其他, offset: 4079, content: 起龕, id: KR6q0592_J_003-mulu-53, level: '2'}
-  - {type: 其他, offset: 4127, content: 下火, id: KR6q0592_J_003-mulu-54, level: '2'}
-  - {type: 其他, offset: 4297, content: 挂真, id: KR6q0592_J_003-mulu-55, level: '2'}
-  - {type: 其他, offset: 4350, content: 起骨, id: KR6q0592_J_003-mulu-56, level: '2'}
-  - {type: 其他, offset: 4438, content: 安位, id: KR6q0592_J_003-mulu-57, level: '2'}
-  - {type: 其他, offset: 4500, content: 首九拈香, id: KR6q0592_J_003-mulu-58, level: '2'}
-  - {type: 其他, offset: 4589, content: 百期設供, id: KR6q0592_J_003-mulu-59, level: '2'}
-  - {type: 其他, offset: 4646, content: 惺中禪人下火, id: KR6q0592_J_003-mulu-60, level: '2'}
-  - {type: 其他, offset: 4702, content: 自皈大德封龕, id: KR6q0592_J_003-mulu-61, level: '2'}
-  - {type: 其他, offset: 4760, content: 起龕, id: KR6q0592_J_003-mulu-62, level: '2'}
-  - {type: 其他, offset: 4806, content: 下火, id: KR6q0592_J_003-mulu-63, level: '2'}
-  - {type: 其他, offset: 4860, content: 起骨, id: KR6q0592_J_003-mulu-64, level: '2'}
-  - {type: 其他, offset: 4911, content: 安位, id: KR6q0592_J_003-mulu-65, level: '2'}
-  - {type: 其他, offset: 4950, content: 滿足忍禪人下火, id: KR6q0592_J_003-mulu-66, level: '2'}
-  - {type: 其他, offset: 4995, content: 燦旨禪人下火, id: KR6q0592_J_003-mulu-67, level: '2'}
-  - {type: 其他, offset: 5063, content: 滿足禪人入塔, id: KR6q0592_J_003-mulu-68, level: '2'}
-  - {type: 其他, offset: 5108, content: 玉溪和尚起龕, id: KR6q0592_J_003-mulu-69, level: '2'}
-  - {type: 其他, offset: 5167, content: 下火, id: KR6q0592_J_003-mulu-70, level: '2'}
-  - {type: 其他, offset: 5215, content: 安位, id: KR6q0592_J_003-mulu-71, level: '2'}
-  - {type: 其他, offset: 5255, content: 起骨, id: KR6q0592_J_003-mulu-72, level: '2'}
-  - {type: 其他, offset: 5307, content: 正庭居士下火, id: KR6q0592_J_003-mulu-73, level: '2'}
-  - {type: 其他, offset: 5347, content: 蜜海禪德起龕, id: KR6q0592_J_003-mulu-74, level: '2'}
-  - {type: 其他, offset: 5392, content: 下火, id: KR6q0592_J_003-mulu-75, level: '2'}
-  - {type: 其他, offset: 5434, content: 寶月禪人入塔, id: KR6q0592_J_003-mulu-76, level: '2'}
-  - {type: 其他, offset: 5510, content: 安土地, id: KR6q0592_J_003-mulu-77, level: '2'}
-  - {type: 其他, offset: 5592, content: 靜禪禪人下火, id: KR6q0592_J_003-mulu-78, level: '2'}
-  - {type: 其他, offset: 5641, content: 問荅, id: KR6q0592_J_003-mulu-79, level: '1'}
-  - {type: 其他, offset: 8771, content: 法語, id: KR6q0592_J_003-mulu-80, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 機緣, id: KR6q0592_J_003-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 514, content: 佛事, id: KR6q0592_J_003-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 516, content: 挂鐘, id: KR6q0592_J_003-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 643, content: 入關, id: KR6q0592_J_003-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 809, content: 慶忠老人起龕, id: KR6q0592_J_003-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 863, content: 入塔, id: KR6q0592_J_003-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 977, content: 首九設供, id: KR6q0592_J_003-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1036, content: 聚雲師翁設忌, id: KR6q0592_J_003-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1132, content: 塑慶忠老人真成安座, id: KR6q0592_J_003-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1204, content: 老人周年設供, id: KR6q0592_J_003-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1265, content: 慶忠老人圓塔, id: KR6q0592_J_003-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1339, content: 禮聚雲祖塔, id: KR6q0592_J_003-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1493, content: 慶忠老人設忌, id: KR6q0592_J_003-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1570, content: 禮佛日東明和尚塔, id: KR6q0592_J_003-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1639, content: 體如和尚起龕, id: KR6q0592_J_003-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1727, content: 下火, id: KR6q0592_J_003-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1824, content: 起骨, id: KR6q0592_J_003-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1899, content: 安座, id: KR6q0592_J_003-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1941, content: 繩若禪人下火, id: KR6q0592_J_003-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1987, content: 天峰和尚下火, id: KR6q0592_J_003-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2064, content: 石琦上座起龕, id: KR6q0592_J_003-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2124, content: 下火, id: KR6q0592_J_003-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2206, content: 起骨, id: KR6q0592_J_003-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2255, content: 入塔, id: KR6q0592_J_003-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2324, content: 笑傳禪人下火, id: KR6q0592_J_003-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2376, content: 明心禪人起龕, id: KR6q0592_J_003-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2428, content: 下火, id: KR6q0592_J_003-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2490, content: 起骨, id: KR6q0592_J_003-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2548, content: 入塔, id: KR6q0592_J_003-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2597, content: 慎初禪人下火, id: KR6q0592_J_003-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2658, content: 密行大德起龕, id: KR6q0592_J_003-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2708, content: 下火, id: KR6q0592_J_003-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2782, content: 起骨, id: KR6q0592_J_003-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2836, content: 入塔, id: KR6q0592_J_003-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2910, content: 常明大德起龕, id: KR6q0592_J_003-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2954, content: 下火, id: KR6q0592_J_003-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3001, content: 汾陽和尚應九, id: KR6q0592_J_003-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3108, content: 喬松和尚設供, id: KR6q0592_J_003-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3170, content: 眉山和尚設供, id: KR6q0592_J_003-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3221, content: 紫垣上座起龕, id: KR6q0592_J_003-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3300, content: 下火, id: KR6q0592_J_003-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3367, content: 俱非上座起龕, id: KR6q0592_J_003-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3439, content: 下火, id: KR6q0592_J_003-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3516, content: 起骨, id: KR6q0592_J_003-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3559, content: 安位, id: KR6q0592_J_003-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3601, content: 起瓶, id: KR6q0592_J_003-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3632, content: 入塔, id: KR6q0592_J_003-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3710, content: 恒心禪德起龕, id: KR6q0592_J_003-mulu-48, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3774, content: 入塔, id: KR6q0592_J_003-mulu-49, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3823, content: 安位, id: KR6q0592_J_003-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3857, content: 慈運和尚應九, id: KR6q0592_J_003-mulu-51, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4014, content: 埜雲老和尚封龕, id: KR6q0592_J_003-mulu-52, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4079, content: 起龕, id: KR6q0592_J_003-mulu-53, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4127, content: 下火, id: KR6q0592_J_003-mulu-54, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4297, content: 挂真, id: KR6q0592_J_003-mulu-55, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4350, content: 起骨, id: KR6q0592_J_003-mulu-56, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4438, content: 安位, id: KR6q0592_J_003-mulu-57, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4500, content: 首九拈香, id: KR6q0592_J_003-mulu-58, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4589, content: 百期設供, id: KR6q0592_J_003-mulu-59, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4646, content: 惺中禪人下火, id: KR6q0592_J_003-mulu-60, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4702, content: 自皈大德封龕, id: KR6q0592_J_003-mulu-61, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4760, content: 起龕, id: KR6q0592_J_003-mulu-62, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4806, content: 下火, id: KR6q0592_J_003-mulu-63, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4860, content: 起骨, id: KR6q0592_J_003-mulu-64, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4911, content: 安位, id: KR6q0592_J_003-mulu-65, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4950, content: 滿足忍禪人下火, id: KR6q0592_J_003-mulu-66, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4995, content: 燦旨禪人下火, id: KR6q0592_J_003-mulu-67, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5063, content: 滿足禪人入塔, id: KR6q0592_J_003-mulu-68, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5108, content: 玉溪和尚起龕, id: KR6q0592_J_003-mulu-69, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5167, content: 下火, id: KR6q0592_J_003-mulu-70, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5215, content: 安位, id: KR6q0592_J_003-mulu-71, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5255, content: 起骨, id: KR6q0592_J_003-mulu-72, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5307, content: 正庭居士下火, id: KR6q0592_J_003-mulu-73, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5347, content: 蜜海禪德起龕, id: KR6q0592_J_003-mulu-74, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5392, content: 下火, id: KR6q0592_J_003-mulu-75, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5434, content: 寶月禪人入塔, id: KR6q0592_J_003-mulu-76, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5510, content: 安土地, id: KR6q0592_J_003-mulu-77, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5592, content: 靜禪禪人下火, id: KR6q0592_J_003-mulu-78, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5641, content: 問荅, id: KR6q0592_J_003-mulu-79, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8771, content: 法語, id: KR6q0592_J_003-mulu-80, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9548, content: 竺峰敏禪師語錄卷之三終, id: KR6q0592_J_003-juan-end, juan_n: '003', jhead: 竺峰敏禪師語錄卷之三終}
 metadata:
   title: 竺峰敏禪師語錄
@@ -97,4 +97,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB483.xml
     old_id: J40nB483
-hash: sha256:a600bd0c3a1c266a589cab27077df37027473bce5c681ff61c9774a46fa70bb9
+hash: sha256:e5a76993748f65ecd4b9219bd2d65f30372e6980df5b92051e93fc530ef36ff4

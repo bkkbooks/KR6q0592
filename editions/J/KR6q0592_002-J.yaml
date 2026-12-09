@@ -8,10 +8,10 @@ body:
   hash: sha256:9f134fbf67ff4c3dea80036ca705d1c0b64008506de7b8807757b2a96ac62b84
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 竺峰敏禪師語錄卷之二, id: KR6q0592_J_002-juan-start, juan_n: '002', jhead: 竺峰敏禪師語錄卷之二}
-  - {type: 其他, offset: 9, content: 住四川忠州敕建振宗禪寺語錄二, id: KR6q0592_J_002-mulu-1, level: '1'}
-  - {type: 其他, offset: 5311, content: 小參, id: KR6q0592_J_002-mulu-2, level: '1'}
-  - {type: 其他, offset: 9461, content: 示眾, id: KR6q0592_J_002-mulu-3, level: '1'}
-  - {type: 其他, offset: 12185, content: 茶話, id: KR6q0592_J_002-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 9, content: 住四川忠州敕建振宗禪寺語錄二, id: KR6q0592_J_002-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5311, content: 小參, id: KR6q0592_J_002-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9461, content: 示眾, id: KR6q0592_J_002-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12185, content: 茶話, id: KR6q0592_J_002-mulu-4, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13166, content: 竺峰敏禪師語錄卷之二終, id: KR6q0592_J_002-juan-end, juan_n: '002', jhead: 竺峰敏禪師語錄卷之二終}
 metadata:
   title: 竺峰敏禪師語錄
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB483.xml
     old_id: J40nB483
-hash: sha256:1a5b3379d3ecb9a400398e3405ddc76c80bbe445b8a076b5173a101223b65ffe
+hash: sha256:d34d1307aa27cda6937cf8b3f6e6184a714421622485d8f07ce07ef44b3a0489

@@ -8,108 +8,108 @@ body:
   hash: sha256:66fbaa84ef7fe7d028ea0f99cdbbfcaa81e2a7b6f3c2060a9a853308233f1cc4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 竺峰敏禪師語錄, id: KR6q0592_J_6a-juan-start, juan_n: 6a, jhead: 竺峰敏禪師語錄}
-  - {type: 其他, offset: 5, content: 上堂, id: KR6q0592_J_6a-mulu-1, level: '2'}
-  - {type: 其他, offset: 4130, content: 佛事, id: KR6q0592_J_6a-mulu-2, level: '2'}
-  - {type: 其他, offset: 4130, content: 法雨和尚請師為鐵祖舍利高峰老和尚衣缽護國童真和尚靈骨起龕, id: KR6q0592_J_6a-mulu-3, level: '3'}
-  - {type: 其他, offset: 4200, content: 入塔, id: KR6q0592_J_6a-mulu-4, level: '3'}
-  - {type: 其他, offset: 4361, content: 法雨寺高峰老和尚忌晨設供, id: KR6q0592_J_6a-mulu-5, level: '3'}
-  - {type: 其他, offset: 4505, content: 震天禪座封龕, id: KR6q0592_J_6a-mulu-6, level: '3'}
-  - {type: 其他, offset: 4562, content: 起龕, id: KR6q0592_J_6a-mulu-7, level: '3'}
-  - {type: 其他, offset: 4610, content: 舉火, id: KR6q0592_J_6a-mulu-8, level: '3'}
-  - {type: 其他, offset: 4666, content: 席紹芳昆玉為母沈氏請對靈, id: KR6q0592_J_6a-mulu-9, level: '3'}
-  - {type: 其他, offset: 4810, content: 禮巫山慈祥和尚塔, id: KR6q0592_J_6a-mulu-10, level: '3'}
-  - {type: 其他, offset: 4912, content: 禮慈常道兄塔, id: KR6q0592_J_6a-mulu-11, level: '3'}
-  - {type: 其他, offset: 4974, content: 蕪湖護國童真和尚設供, id: KR6q0592_J_6a-mulu-12, level: '3'}
-  - {type: 其他, offset: 5290, content: 聯芳, id: KR6q0592_J_6a-mulu-13, level: '2'}
-  - {type: 其他, offset: 5290, content: 囑萬堂維那, id: KR6q0592_J_6a-mulu-14, level: '3'}
-  - {type: 其他, offset: 5351, content: 囑遍堂書記, id: KR6q0592_J_6a-mulu-15, level: '3'}
-  - {type: 其他, offset: 5412, content: 囑蔚堂藏主, id: KR6q0592_J_6a-mulu-16, level: '3'}
-  - {type: 其他, offset: 5473, content: 囑杰堂堂主, id: KR6q0592_J_6a-mulu-17, level: '3'}
-  - {type: 其他, offset: 5534, content: 囑豁堂聖僧, id: KR6q0592_J_6a-mulu-18, level: '3'}
-  - {type: 其他, offset: 5595, content: 請讚, id: KR6q0592_J_6a-mulu-19, level: '2'}
-  - {type: 其他, offset: 5595, content: 慶忠老人楞嚴, id: KR6q0592_J_6a-mulu-20, level: '3'}
-  - {type: 其他, offset: 5735, content: 慶忠老人讚, id: KR6q0592_J_6a-mulu-21, level: '3'}
-  - {type: 其他, offset: 5865, content: 高峰老和尚讚, id: KR6q0592_J_6a-mulu-22, level: '3'}
-  - {type: 其他, offset: 5963, content: 紫柏大師讚, id: KR6q0592_J_6a-mulu-23, level: '3'}
-  - {type: 其他, offset: 6045, content: 功德林讚, id: KR6q0592_J_6a-mulu-24, level: '3'}
-  - {type: 其他, offset: 6121, content: 雲祖鐵祖高峰老和尚共軸, id: KR6q0592_J_6a-mulu-25, level: '3'}
-  - {type: 其他, offset: 6220, content: 書, id: KR6q0592_J_6a-mulu-26, level: '2'}
-  - {type: 其他, offset: 6492, content: 文, id: KR6q0592_J_6a-mulu-27, level: '2'}
-  - {type: 其他, offset: 7046, content: 詩偈, id: KR6q0592_J_6a-mulu-28, level: '2'}
-  - {type: 其他, offset: 7046, content: 和東坡蘇公遊徑山七言古, id: KR6q0592_J_6a-mulu-29, level: '3'}
-  - {type: 其他, offset: 7535, content: 又步蘇公五言, id: KR6q0592_J_6a-mulu-30, level: '3'}
-  - {type: 其他, offset: 7621, content: 巫山十二峰, id: KR6q0592_J_6a-mulu-31, level: '3'}
-  - {type: 其他, offset: 7682, content: 祝法雨和尚, id: KR6q0592_J_6a-mulu-32, level: '3'}
-  - {type: 其他, offset: 7743, content: 過金山步蘇公韻, id: KR6q0592_J_6a-mulu-33, level: '3'}
-  - {type: 其他, offset: 7806, content: 寄懷載孺俗兄, id: KR6q0592_J_6a-mulu-34, level: '3'}
-  - {type: 其他, offset: 7872, content: 詠十姊妹花, id: KR6q0592_J_6a-mulu-35, level: '3'}
-  - {type: 其他, offset: 7933, content: 過湖口阻雨, id: KR6q0592_J_6a-mulu-36, level: '3'}
-  - {type: 其他, offset: 7978, content: 贈玉峰和尚, id: KR6q0592_J_6a-mulu-37, level: '3'}
-  - {type: 其他, offset: 8023, content: 贈臬憲于公護法, id: KR6q0592_J_6a-mulu-38, level: '3'}
-  - {type: 其他, offset: 8070, content: 贈佟太尊, id: KR6q0592_J_6a-mulu-39, level: '3'}
-  - {type: 其他, offset: 8114, content: 渡錢塘江, id: KR6q0592_J_6a-mulu-40, level: '3'}
-  - {type: 其他, offset: 8158, content: 和阿諾和尚韻兼贈之, id: KR6q0592_J_6a-mulu-41, level: '3'}
-  - {type: 其他, offset: 8207, content: 飛來峰, id: KR6q0592_J_6a-mulu-42, level: '3'}
-  - {type: 其他, offset: 8250, content: 普陀十二景, id: KR6q0592_J_6a-mulu-43, level: '3'}
-  - {type: 其他, offset: 8255, content: 梅灣春曉, id: KR6q0592_J_6a-mulu-44, level: '4'}
-  - {type: 其他, offset: 8287, content: 茶山夙霧, id: KR6q0592_J_6a-mulu-45, level: '4'}
-  - {type: 其他, offset: 8319, content: 古洞潮音, id: KR6q0592_J_6a-mulu-46, level: '4'}
-  - {type: 其他, offset: 8351, content: 龜潭寒碧, id: KR6q0592_J_6a-mulu-47, level: '4'}
-  - {type: 其他, offset: 8383, content: 天門清梵, id: KR6q0592_J_6a-mulu-48, level: '4'}
-  - {type: 其他, offset: 8415, content: 磐陀曉日, id: KR6q0592_J_6a-mulu-49, level: '4'}
-  - {type: 其他, offset: 8447, content: 千步金沙, id: KR6q0592_J_6a-mulu-50, level: '4'}
-  - {type: 其他, offset: 8479, content: 蓮洋午渡, id: KR6q0592_J_6a-mulu-51, level: '4'}
-  - {type: 其他, offset: 8511, content: 罏峰翠靄, id: KR6q0592_J_6a-mulu-52, level: '4'}
-  - {type: 其他, offset: 8543, content: 缽盂鴻灝, id: KR6q0592_J_6a-mulu-53, level: '4'}
-  - {type: 其他, offset: 8575, content: 靜室茶煙, id: KR6q0592_J_6a-mulu-54, level: '4'}
-  - {type: 其他, offset: 8607, content: 洛伽燈火, id: KR6q0592_J_6a-mulu-55, level: '4'}
-  - {type: 其他, offset: 8639, content: 贈香積祥和尚, id: KR6q0592_J_6a-mulu-56, level: '3'}
-  - {type: 其他, offset: 8673, content: 楞嚴八詠和同岑和尚韻, id: KR6q0592_J_6a-mulu-57, level: '3'}
-  - {type: 其他, offset: 8683, content: 龍亭, id: KR6q0592_J_6a-mulu-58, level: '3'}
-  - {type: 其他, offset: 8724, content: 紫柏院, id: KR6q0592_J_6a-mulu-59, level: '3'}
-  - {type: 其他, offset: 8761, content: 功德林, id: KR6q0592_J_6a-mulu-60, level: '3'}
-  - {type: 其他, offset: 8802, content: 書本經坊, id: KR6q0592_J_6a-mulu-61, level: '3'}
-  - {type: 其他, offset: 8834, content: 禪堂, id: KR6q0592_J_6a-mulu-62, level: '3'}
-  - {type: 其他, offset: 8869, content: 笠院, id: KR6q0592_J_6a-mulu-63, level: '3'}
-  - {type: 其他, offset: 8902, content: 十地靜室, id: KR6q0592_J_6a-mulu-64, level: '3'}
-  - {type: 其他, offset: 8934, content: 放生池, id: KR6q0592_J_6a-mulu-65, level: '3'}
-  - {type: 其他, offset: 8965, content: 渡湖, id: KR6q0592_J_6a-mulu-66, level: '3'}
-  - {type: 其他, offset: 8991, content: 灩澦堆, id: KR6q0592_J_6a-mulu-67, level: '3'}
-  - {type: 其他, offset: 9014, content: 宿巫山, id: KR6q0592_J_6a-mulu-68, level: '3'}
-  - {type: 其他, offset: 9037, content: 泊觀音洲, id: KR6q0592_J_6a-mulu-69, level: '3'}
-  - {type: 其他, offset: 9061, content: 登晴川閣, id: KR6q0592_J_6a-mulu-70, level: '3'}
-  - {type: 其他, offset: 9085, content: 望黃鶴樓, id: KR6q0592_J_6a-mulu-71, level: '3'}
-  - {type: 其他, offset: 9109, content: 過小孤山, id: KR6q0592_J_6a-mulu-72, level: '3'}
-  - {type: 其他, offset: 9133, content: 望大孤山, id: KR6q0592_J_6a-mulu-73, level: '3'}
-  - {type: 其他, offset: 9157, content: 廬山, id: KR6q0592_J_6a-mulu-74, level: '3'}
-  - {type: 其他, offset: 9179, content: 夜過虎丘, id: KR6q0592_J_6a-mulu-75, level: '3'}
-  - {type: 其他, offset: 9203, content: 姑蘇紅蝦池, id: KR6q0592_J_6a-mulu-76, level: '3'}
-  - {type: 其他, offset: 9228, content: 雞冠花, id: KR6q0592_J_6a-mulu-77, level: '3'}
-  - {type: 其他, offset: 9251, content: 遊湖, id: KR6q0592_J_6a-mulu-78, level: '3'}
-  - {type: 其他, offset: 9295, content: 法雨晚步, id: KR6q0592_J_6a-mulu-79, level: '3'}
-  - {type: 其他, offset: 9319, content: 法華洞, id: KR6q0592_J_6a-mulu-80, level: '3'}
-  - {type: 其他, offset: 9342, content: 梵音洞, id: KR6q0592_J_6a-mulu-81, level: '3'}
-  - {type: 其他, offset: 9365, content: 遲歸, id: KR6q0592_J_6a-mulu-82, level: '3'}
-  - {type: 其他, offset: 9387, content: 乘興, id: KR6q0592_J_6a-mulu-83, level: '3'}
-  - {type: 其他, offset: 9409, content: 語溪, id: KR6q0592_J_6a-mulu-84, level: '3'}
-  - {type: 其他, offset: 9431, content: 大佛頭, id: KR6q0592_J_6a-mulu-85, level: '3'}
-  - {type: 其他, offset: 9476, content: 西湖十景, id: KR6q0592_J_6a-mulu-86, level: '3'}
-  - {type: 其他, offset: 9480, content: 斷橋殘雪, id: KR6q0592_J_6a-mulu-87, level: '4'}
-  - {type: 其他, offset: 9504, content: 蘇堤春曉, id: KR6q0592_J_6a-mulu-88, level: '4'}
-  - {type: 其他, offset: 9528, content: 平湖秋月, id: KR6q0592_J_6a-mulu-89, level: '4'}
-  - {type: 其他, offset: 9552, content: 曲苑風荷, id: KR6q0592_J_6a-mulu-90, level: '4'}
-  - {type: 其他, offset: 9580, content: 三潭映月, id: KR6q0592_J_6a-mulu-91, level: '4'}
-  - {type: 其他, offset: 9604, content: 花港觀魚, id: KR6q0592_J_6a-mulu-92, level: '4'}
-  - {type: 其他, offset: 9628, content: 柳浪聞鶯, id: KR6q0592_J_6a-mulu-93, level: '4'}
-  - {type: 其他, offset: 9652, content: 兩峰插雲, id: KR6q0592_J_6a-mulu-94, level: '4'}
-  - {type: 其他, offset: 9676, content: 雷峰西照, id: KR6q0592_J_6a-mulu-95, level: '4'}
-  - {type: 其他, offset: 9700, content: 南屏晚鐘, id: KR6q0592_J_6a-mulu-96, level: '4'}
-  - {type: 其他, offset: 9724, content: 岳王墳, id: KR6q0592_J_6a-mulu-97, level: '3'}
-  - {type: 其他, offset: 9747, content: 寫意, id: KR6q0592_J_6a-mulu-98, level: '3'}
-  - {type: 其他, offset: 9769, content: 晏坐, id: KR6q0592_J_6a-mulu-99, level: '3'}
-  - {type: 其他, offset: 9791, content: 詠老少年, id: KR6q0592_J_6a-mulu-100, level: '3'}
-  - {type: 附文, offset: 9842, content: 後錄, id: KR6q0592_J_6a-mulu-101, level: '1'}
-  - {type: 附文, offset: 9842, content: 目次, id: KR6q0592_J_6a-mulu-102, level: '2'}
+  - {type: 'cbeta:mulu', offset: 5, content: 上堂, id: KR6q0592_J_6a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4130, content: 佛事, id: KR6q0592_J_6a-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4130, content: 法雨和尚請師為鐵祖舍利高峰老和尚衣缽護國童真和尚靈骨起龕, id: KR6q0592_J_6a-mulu-3, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4200, content: 入塔, id: KR6q0592_J_6a-mulu-4, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4361, content: 法雨寺高峰老和尚忌晨設供, id: KR6q0592_J_6a-mulu-5, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4505, content: 震天禪座封龕, id: KR6q0592_J_6a-mulu-6, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4562, content: 起龕, id: KR6q0592_J_6a-mulu-7, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4610, content: 舉火, id: KR6q0592_J_6a-mulu-8, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4666, content: 席紹芳昆玉為母沈氏請對靈, id: KR6q0592_J_6a-mulu-9, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4810, content: 禮巫山慈祥和尚塔, id: KR6q0592_J_6a-mulu-10, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4912, content: 禮慈常道兄塔, id: KR6q0592_J_6a-mulu-11, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4974, content: 蕪湖護國童真和尚設供, id: KR6q0592_J_6a-mulu-12, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5290, content: 聯芳, id: KR6q0592_J_6a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5290, content: 囑萬堂維那, id: KR6q0592_J_6a-mulu-14, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5351, content: 囑遍堂書記, id: KR6q0592_J_6a-mulu-15, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5412, content: 囑蔚堂藏主, id: KR6q0592_J_6a-mulu-16, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5473, content: 囑杰堂堂主, id: KR6q0592_J_6a-mulu-17, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5534, content: 囑豁堂聖僧, id: KR6q0592_J_6a-mulu-18, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5595, content: 請讚, id: KR6q0592_J_6a-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5595, content: 慶忠老人楞嚴, id: KR6q0592_J_6a-mulu-20, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5735, content: 慶忠老人讚, id: KR6q0592_J_6a-mulu-21, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5865, content: 高峰老和尚讚, id: KR6q0592_J_6a-mulu-22, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5963, content: 紫柏大師讚, id: KR6q0592_J_6a-mulu-23, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6045, content: 功德林讚, id: KR6q0592_J_6a-mulu-24, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6121, content: 雲祖鐵祖高峰老和尚共軸, id: KR6q0592_J_6a-mulu-25, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6220, content: 書, id: KR6q0592_J_6a-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6492, content: 文, id: KR6q0592_J_6a-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7046, content: 詩偈, id: KR6q0592_J_6a-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7046, content: 和東坡蘇公遊徑山七言古, id: KR6q0592_J_6a-mulu-29, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7535, content: 又步蘇公五言, id: KR6q0592_J_6a-mulu-30, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7621, content: 巫山十二峰, id: KR6q0592_J_6a-mulu-31, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7682, content: 祝法雨和尚, id: KR6q0592_J_6a-mulu-32, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7743, content: 過金山步蘇公韻, id: KR6q0592_J_6a-mulu-33, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7806, content: 寄懷載孺俗兄, id: KR6q0592_J_6a-mulu-34, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7872, content: 詠十姊妹花, id: KR6q0592_J_6a-mulu-35, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7933, content: 過湖口阻雨, id: KR6q0592_J_6a-mulu-36, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7978, content: 贈玉峰和尚, id: KR6q0592_J_6a-mulu-37, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8023, content: 贈臬憲于公護法, id: KR6q0592_J_6a-mulu-38, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8070, content: 贈佟太尊, id: KR6q0592_J_6a-mulu-39, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8114, content: 渡錢塘江, id: KR6q0592_J_6a-mulu-40, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8158, content: 和阿諾和尚韻兼贈之, id: KR6q0592_J_6a-mulu-41, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8207, content: 飛來峰, id: KR6q0592_J_6a-mulu-42, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8250, content: 普陀十二景, id: KR6q0592_J_6a-mulu-43, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8255, content: 梅灣春曉, id: KR6q0592_J_6a-mulu-44, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8287, content: 茶山夙霧, id: KR6q0592_J_6a-mulu-45, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8319, content: 古洞潮音, id: KR6q0592_J_6a-mulu-46, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8351, content: 龜潭寒碧, id: KR6q0592_J_6a-mulu-47, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8383, content: 天門清梵, id: KR6q0592_J_6a-mulu-48, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8415, content: 磐陀曉日, id: KR6q0592_J_6a-mulu-49, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8447, content: 千步金沙, id: KR6q0592_J_6a-mulu-50, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8479, content: 蓮洋午渡, id: KR6q0592_J_6a-mulu-51, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8511, content: 罏峰翠靄, id: KR6q0592_J_6a-mulu-52, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8543, content: 缽盂鴻灝, id: KR6q0592_J_6a-mulu-53, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8575, content: 靜室茶煙, id: KR6q0592_J_6a-mulu-54, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8607, content: 洛伽燈火, id: KR6q0592_J_6a-mulu-55, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8639, content: 贈香積祥和尚, id: KR6q0592_J_6a-mulu-56, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8673, content: 楞嚴八詠和同岑和尚韻, id: KR6q0592_J_6a-mulu-57, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8683, content: 龍亭, id: KR6q0592_J_6a-mulu-58, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8724, content: 紫柏院, id: KR6q0592_J_6a-mulu-59, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8761, content: 功德林, id: KR6q0592_J_6a-mulu-60, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8802, content: 書本經坊, id: KR6q0592_J_6a-mulu-61, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8834, content: 禪堂, id: KR6q0592_J_6a-mulu-62, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8869, content: 笠院, id: KR6q0592_J_6a-mulu-63, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8902, content: 十地靜室, id: KR6q0592_J_6a-mulu-64, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8934, content: 放生池, id: KR6q0592_J_6a-mulu-65, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8965, content: 渡湖, id: KR6q0592_J_6a-mulu-66, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8991, content: 灩澦堆, id: KR6q0592_J_6a-mulu-67, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9014, content: 宿巫山, id: KR6q0592_J_6a-mulu-68, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9037, content: 泊觀音洲, id: KR6q0592_J_6a-mulu-69, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9061, content: 登晴川閣, id: KR6q0592_J_6a-mulu-70, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9085, content: 望黃鶴樓, id: KR6q0592_J_6a-mulu-71, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9109, content: 過小孤山, id: KR6q0592_J_6a-mulu-72, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9133, content: 望大孤山, id: KR6q0592_J_6a-mulu-73, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9157, content: 廬山, id: KR6q0592_J_6a-mulu-74, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9179, content: 夜過虎丘, id: KR6q0592_J_6a-mulu-75, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9203, content: 姑蘇紅蝦池, id: KR6q0592_J_6a-mulu-76, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9228, content: 雞冠花, id: KR6q0592_J_6a-mulu-77, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9251, content: 遊湖, id: KR6q0592_J_6a-mulu-78, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9295, content: 法雨晚步, id: KR6q0592_J_6a-mulu-79, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9319, content: 法華洞, id: KR6q0592_J_6a-mulu-80, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9342, content: 梵音洞, id: KR6q0592_J_6a-mulu-81, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9365, content: 遲歸, id: KR6q0592_J_6a-mulu-82, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9387, content: 乘興, id: KR6q0592_J_6a-mulu-83, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9409, content: 語溪, id: KR6q0592_J_6a-mulu-84, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9431, content: 大佛頭, id: KR6q0592_J_6a-mulu-85, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9476, content: 西湖十景, id: KR6q0592_J_6a-mulu-86, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9480, content: 斷橋殘雪, id: KR6q0592_J_6a-mulu-87, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9504, content: 蘇堤春曉, id: KR6q0592_J_6a-mulu-88, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9528, content: 平湖秋月, id: KR6q0592_J_6a-mulu-89, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9552, content: 曲苑風荷, id: KR6q0592_J_6a-mulu-90, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9580, content: 三潭映月, id: KR6q0592_J_6a-mulu-91, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9604, content: 花港觀魚, id: KR6q0592_J_6a-mulu-92, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9628, content: 柳浪聞鶯, id: KR6q0592_J_6a-mulu-93, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9652, content: 兩峰插雲, id: KR6q0592_J_6a-mulu-94, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9676, content: 雷峰西照, id: KR6q0592_J_6a-mulu-95, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9700, content: 南屏晚鐘, id: KR6q0592_J_6a-mulu-96, level: '4', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9724, content: 岳王墳, id: KR6q0592_J_6a-mulu-97, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9747, content: 寫意, id: KR6q0592_J_6a-mulu-98, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9769, content: 晏坐, id: KR6q0592_J_6a-mulu-99, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9791, content: 詠老少年, id: KR6q0592_J_6a-mulu-100, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9842, content: 後錄, id: KR6q0592_J_6a-mulu-101, level: '1', mulu_type: 附文}
+  - {type: 'cbeta:mulu', offset: 9842, content: 目次, id: KR6q0592_J_6a-mulu-102, level: '2', mulu_type: 附文}
 metadata:
   title: 竺峰敏禪師語錄
   edition:
@@ -118,4 +118,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB483.xml
     old_id: J40nB483
-hash: sha256:07769cec73b37a534df94b37648272291293aa6efe003ec8f6537a30c5cbba99
+hash: sha256:b1db660bc9b7ccff20961242385305395960c9fea3be37eb1335a9bf13f3e069

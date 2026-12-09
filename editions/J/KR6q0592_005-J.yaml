@@ -8,61 +8,61 @@ body:
   hash: sha256:3a32206d8e8ab3b427bc32e5549b7ed749dfd94b1ddbe1c47de1abcf978918fe
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 竺峰敏禪師語錄卷之五, id: KR6q0592_J_005-juan-start, juan_n: '005', jhead: 竺峰敏禪師語錄卷之五}
-  - {type: 其他, offset: 9, content: 書問, id: KR6q0592_J_005-mulu-1, level: '1'}
-  - {type: 其他, offset: 11, content: 復沈縣尹, id: KR6q0592_J_005-mulu-2, level: '2'}
-  - {type: 其他, offset: 190, content: 候童真和尚, id: KR6q0592_J_005-mulu-3, level: '2'}
-  - {type: 其他, offset: 353, content: 候嵩山馬司君, id: KR6q0592_J_005-mulu-4, level: '2'}
-  - {type: 其他, offset: 529, content: 復杜瑞蘭居士, id: KR6q0592_J_005-mulu-5, level: '2'}
-  - {type: 其他, offset: 708, content: 復童和尚, id: KR6q0592_J_005-mulu-6, level: '2'}
-  - {type: 其他, offset: 1159, content: 復別菴和尚, id: KR6q0592_J_005-mulu-7, level: '2'}
-  - {type: 其他, offset: 1638, content: 復體如和尚, id: KR6q0592_J_005-mulu-8, level: '2'}
-  - {type: 其他, offset: 1822, content: 復醒徹和尚, id: KR6q0592_J_005-mulu-9, level: '2'}
-  - {type: 其他, offset: 2034, content: 候嵩山馬司君, id: KR6q0592_J_005-mulu-10, level: '2'}
-  - {type: 其他, offset: 2190, content: 候黃星馬檀越, id: KR6q0592_J_005-mulu-11, level: '2'}
-  - {type: 其他, offset: 2311, content: 候石司馬新君, id: KR6q0592_J_005-mulu-12, level: '2'}
-  - {type: 其他, offset: 2413, content: 鏃可中馬檀越, id: KR6q0592_J_005-mulu-13, level: '2'}
-  - {type: 其他, offset: 2578, content: 賀劉鎮臺壽, id: KR6q0592_J_005-mulu-14, level: '2'}
-  - {type: 其他, offset: 2785, content: 候嵩山馬司君, id: KR6q0592_J_005-mulu-15, level: '2'}
-  - {type: 其他, offset: 2939, content: 復千峰和尚, id: KR6q0592_J_005-mulu-16, level: '2'}
-  - {type: 其他, offset: 3080, content: 復馬新君, id: KR6q0592_J_005-mulu-17, level: '2'}
-  - {type: 其他, offset: 3330, content: 復學正鄒檀越, id: KR6q0592_J_005-mulu-18, level: '2'}
-  - {type: 其他, offset: 3501, content: 復笑旨上座, id: KR6q0592_J_005-mulu-19, level: '2'}
-  - {type: 其他, offset: 3662, content: 復海若眾座, id: KR6q0592_J_005-mulu-20, level: '2'}
-  - {type: 其他, offset: 3849, content: 候武貞劉文學昆玉, id: KR6q0592_J_005-mulu-21, level: '2'}
-  - {type: 其他, offset: 4002, content: 寄況盈沖昆玉, id: KR6q0592_J_005-mulu-22, level: '2'}
-  - {type: 其他, offset: 4231, content: 上座, id: KR6q0592_J_005-mulu-23, level: '2'}
-  - {type: 其他, offset: 4376, content: 候若石和尚, id: KR6q0592_J_005-mulu-24, level: '2'}
-  - {type: 其他, offset: 4511, content: 復蓉城葉檀越, id: KR6q0592_J_005-mulu-25, level: '2'}
-  - {type: 其他, offset: 4682, content: 復黃陳眾檀越, id: KR6q0592_J_005-mulu-26, level: '2'}
-  - {type: 其他, offset: 4813, content: 復學正鄒檀越, id: KR6q0592_J_005-mulu-27, level: '2'}
-  - {type: 其他, offset: 4968, content: 又, id: KR6q0592_J_005-mulu-28, level: '2'}
-  - {type: 其他, offset: 5117, content: 聯芳偈, id: KR6q0592_J_005-mulu-29, level: '1'}
-  - {type: 其他, offset: 5120, content: 囑鑑堂上座, id: KR6q0592_J_005-mulu-30, level: '2'}
-  - {type: 其他, offset: 5267, content: 囑慶堂上座, id: KR6q0592_J_005-mulu-31, level: '2'}
-  - {type: 其他, offset: 5328, content: 代囑正幢禪座, id: KR6q0592_J_005-mulu-32, level: '2'}
-  - {type: 其他, offset: 5362, content: 囑覺堂上座, id: KR6q0592_J_005-mulu-33, level: '2'}
-  - {type: 其他, offset: 5422, content: 囑淨修大德, id: KR6q0592_J_005-mulu-34, level: '2'}
-  - {type: 其他, offset: 5483, content: 囑濟堂知藏, id: KR6q0592_J_005-mulu-35, level: '2'}
-  - {type: 其他, offset: 5544, content: 代囑繼堂上座, id: KR6q0592_J_005-mulu-36, level: '2'}
-  - {type: 其他, offset: 5606, content: 囑誨堂藏主, id: KR6q0592_J_005-mulu-37, level: '2'}
-  - {type: 其他, offset: 5667, content: 囑永堂書狀, id: KR6q0592_J_005-mulu-38, level: '2'}
-  - {type: 其他, offset: 5728, content: 囑徹堂上座, id: KR6q0592_J_005-mulu-39, level: '2'}
-  - {type: 其他, offset: 5789, content: 囑碩堂上座, id: KR6q0592_J_005-mulu-40, level: '2'}
-  - {type: 其他, offset: 5850, content: 囑月堂知藏, id: KR6q0592_J_005-mulu-41, level: '2'}
-  - {type: 其他, offset: 5911, content: 雜述, id: KR6q0592_J_005-mulu-42, level: '1'}
-  - {type: 其他, offset: 5913, content: 募鑄四十八願洪鐘引, id: KR6q0592_J_005-mulu-43, level: '2'}
-  - {type: 其他, offset: 6014, content: 新鑄鐘磬銘, id: KR6q0592_J_005-mulu-44, level: '2'}
-  - {type: 其他, offset: 6179, content: 募塑功德引, id: KR6q0592_J_005-mulu-45, level: '2'}
-  - {type: 其他, offset: 6371, content: 募重修普樂寺引, id: KR6q0592_J_005-mulu-46, level: '2'}
-  - {type: 其他, offset: 6571, content: 募慶佛誕引, id: KR6q0592_J_005-mulu-47, level: '2'}
-  - {type: 其他, offset: 6688, content: 募疏, id: KR6q0592_J_005-mulu-48, level: '2'}
-  - {type: 其他, offset: 6839, content: 募修萬聚山方廣禪院疏, id: KR6q0592_J_005-mulu-49, level: '2'}
-  - {type: 其他, offset: 7081, content: 募修白雲菴疏, id: KR6q0592_J_005-mulu-50, level: '2'}
-  - {type: 其他, offset: 7231, content: 法派, id: KR6q0592_J_005-mulu-51, level: '2'}
+  - {type: 'cbeta:mulu', offset: 9, content: 書問, id: KR6q0592_J_005-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11, content: 復沈縣尹, id: KR6q0592_J_005-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 190, content: 候童真和尚, id: KR6q0592_J_005-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 353, content: 候嵩山馬司君, id: KR6q0592_J_005-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 529, content: 復杜瑞蘭居士, id: KR6q0592_J_005-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 708, content: 復童和尚, id: KR6q0592_J_005-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1159, content: 復別菴和尚, id: KR6q0592_J_005-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1638, content: 復體如和尚, id: KR6q0592_J_005-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1822, content: 復醒徹和尚, id: KR6q0592_J_005-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2034, content: 候嵩山馬司君, id: KR6q0592_J_005-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2190, content: 候黃星馬檀越, id: KR6q0592_J_005-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2311, content: 候石司馬新君, id: KR6q0592_J_005-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2413, content: 鏃可中馬檀越, id: KR6q0592_J_005-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2578, content: 賀劉鎮臺壽, id: KR6q0592_J_005-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2785, content: 候嵩山馬司君, id: KR6q0592_J_005-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2939, content: 復千峰和尚, id: KR6q0592_J_005-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3080, content: 復馬新君, id: KR6q0592_J_005-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3330, content: 復學正鄒檀越, id: KR6q0592_J_005-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3501, content: 復笑旨上座, id: KR6q0592_J_005-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3662, content: 復海若眾座, id: KR6q0592_J_005-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3849, content: 候武貞劉文學昆玉, id: KR6q0592_J_005-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4002, content: 寄況盈沖昆玉, id: KR6q0592_J_005-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4231, content: 上座, id: KR6q0592_J_005-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4376, content: 候若石和尚, id: KR6q0592_J_005-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4511, content: 復蓉城葉檀越, id: KR6q0592_J_005-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4682, content: 復黃陳眾檀越, id: KR6q0592_J_005-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4813, content: 復學正鄒檀越, id: KR6q0592_J_005-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4968, content: 又, id: KR6q0592_J_005-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5117, content: 聯芳偈, id: KR6q0592_J_005-mulu-29, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5120, content: 囑鑑堂上座, id: KR6q0592_J_005-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5267, content: 囑慶堂上座, id: KR6q0592_J_005-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5328, content: 代囑正幢禪座, id: KR6q0592_J_005-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5362, content: 囑覺堂上座, id: KR6q0592_J_005-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5422, content: 囑淨修大德, id: KR6q0592_J_005-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5483, content: 囑濟堂知藏, id: KR6q0592_J_005-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5544, content: 代囑繼堂上座, id: KR6q0592_J_005-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5606, content: 囑誨堂藏主, id: KR6q0592_J_005-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5667, content: 囑永堂書狀, id: KR6q0592_J_005-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5728, content: 囑徹堂上座, id: KR6q0592_J_005-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5789, content: 囑碩堂上座, id: KR6q0592_J_005-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5850, content: 囑月堂知藏, id: KR6q0592_J_005-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5911, content: 雜述, id: KR6q0592_J_005-mulu-42, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5913, content: 募鑄四十八願洪鐘引, id: KR6q0592_J_005-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6014, content: 新鑄鐘磬銘, id: KR6q0592_J_005-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6179, content: 募塑功德引, id: KR6q0592_J_005-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6371, content: 募重修普樂寺引, id: KR6q0592_J_005-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6571, content: 募慶佛誕引, id: KR6q0592_J_005-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6688, content: 募疏, id: KR6q0592_J_005-mulu-48, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6839, content: 募修萬聚山方廣禪院疏, id: KR6q0592_J_005-mulu-49, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7081, content: 募修白雲菴疏, id: KR6q0592_J_005-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7231, content: 法派, id: KR6q0592_J_005-mulu-51, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7281, content: 竺峰敏禪師語錄卷之五終, id: KR6q0592_J_005-juan-end, juan_n: '005', jhead: 竺峰敏禪師語錄卷之五終}
-  - {type: 其他, offset: 7281, content: 住浙江嘉興楞嚴禪寺語錄, id: KR6q0592_J_005-mulu-52, level: '1'}
-  - {type: 序, offset: 7281, content: 序, id: KR6q0592_J_005-mulu-53, level: '2'}
-  - {type: 其他, offset: 7890, content: 請啟, id: KR6q0592_J_005-mulu-54, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7281, content: 住浙江嘉興楞嚴禪寺語錄, id: KR6q0592_J_005-mulu-52, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7281, content: 序, id: KR6q0592_J_005-mulu-53, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 7890, content: 請啟, id: KR6q0592_J_005-mulu-54, level: '2', mulu_type: 其他}
 metadata:
   title: 竺峰敏禪師語錄
   edition:
@@ -71,4 +71,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB483.xml
     old_id: J40nB483
-hash: sha256:7edf635e0e502f3709f618df8f8eaaebbde197cd187eb78c7bfc60fd13b1170a
+hash: sha256:caadb3cee9b4fdd542aae812c495dca14717becb48a5a3164473e11adf2f3f0b

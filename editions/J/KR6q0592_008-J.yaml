@@ -8,7 +8,7 @@ body:
   hash: sha256:d86a2d32cdd10b559ba40910aa7a920be12c5c0b751f65da9245fb8a287d5525
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 竺峰敏禪師後錄卷上, id: KR6q0592_J_6b-juan-start, juan_n: 6b, jhead: 竺峰敏禪師後錄卷上}
-  - {type: 附文, offset: 7, content: 再住四川忠州敕建振宗禪寺語錄, id: KR6q0592_J_6b-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 7, content: 再住四川忠州敕建振宗禪寺語錄, id: KR6q0592_J_6b-mulu-1, level: '2', mulu_type: 附文}
   - {type: 'cbeta:juan-end', offset: 7206, content: 竺峰敏禪師後錄卷上終, id: KR6q0592_J_6b-juan-end, juan_n: 6b, jhead: 竺峰敏禪師後錄卷上終}
 metadata:
   title: 竺峰敏禪師語錄
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J40/J40nB483.xml
     old_id: J40nB483
-hash: sha256:739b3142a11e3aa425d49f910dbafdc375cfc78913d97159925b1cb21a620c97
+hash: sha256:4af36a32775e35c7c1e709084301b007bc763d788a898c1929ac3a03bd5504b6
